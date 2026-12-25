@@ -154,7 +154,7 @@
 
         space {
             bindings = <&kp SPACE>;
-            key-positions = <30 31>;
+            key-positions = <29 30>;
         };
     };
 
@@ -217,3 +217,4 @@
         };
     };
 };
+c
